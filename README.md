@@ -3,7 +3,7 @@
 ## 👤 인적 사항
 - **이름:** 이승훈 (Lee Seung-hun)
 - **이메일:** smerits0318@naver.com
-- **GitHub:** [github.com/seunghoon-dev](https://github.com)
+- **GitHub:** [(https://github.com/SeungHunLee-0318)](https://github.com)
 
 ---
 
@@ -17,7 +17,7 @@
 ---
 
 ## 🎓 교육 (Education)
-- **OO대학교 데이터 분석 및 딥러닝 전공** (졸업 예정)
+- **광운대학교 데이터 분석 및 딥러닝 전공** (2026년 기준 광운대학교 인공지능융합학부 정보융합학 3학년 재학중)
 - **K-MOOC:** 웨어러블 로봇을 위한 휴먼 데이터 분석 심화 과정 수료
 - **Open Source Software Practice:** 오픈소스 생태계 및 대규모 협업 프로젝트 과정 이수
 
